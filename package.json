@@ -1,0 +1,15 @@
+{
+  "name": "smblike",
+  "version": "1.0.0",
+  "description": "SMB-like file transfer core — atomic write, mtime preservation, chunked resumable upload, Range download",
+  "main": "src/SMBLike.js",
+  "exports": {
+    ".": {
+      "import":  "./src/SMBLike.mjs",
+      "require": "./src/SMBLike.js"
+    }
+  },
+  "dependencies": {
+    "multer": "^2.0.0"
+  }
+}

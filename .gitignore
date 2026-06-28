@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Runtime directories (created automatically by SMBLike)
+storage/
+chunks/
+tmp/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
+.env.*
